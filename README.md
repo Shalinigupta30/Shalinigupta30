@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg" />
-  <img src="header-light.svg" width="100%" alt="Shalini Gupta — Python developer and Computer Science student at the University of Delhi. Interested in AI and ML." />
-</picture>
+    <source media="(prefers-color-scheme: dark)" srcset="hero-3d-dark.svg" />
+    <img src="hero-3d-light.svg" width="100%" alt="Shalini Gupta — Python developer and Computer Science student at the University of Delhi, shown beside an isometric 3D stack of Python, Django, SQL and AI blocks." />
+  </picture>
 
 <p align="center"><img src="intro.svg" width="780" alt="Python / Django / SQL · Exploring AI and machine learning · Internal SIH 2025 finalist" /></p>
 
@@ -21,8 +21,8 @@ I'm **Shalini Gupta**, a Computer Science undergraduate at the **University of D
 
 <a href="https://github.com/Shalinigupta30/resume-builder-web-app">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="project-dark.svg" />
-    <img src="project-light.svg" width="100%" alt="Resume Builder: collect details, store information with Django and SQLite, and generate a structured resume. Workflow illustration." />
+    <source media="(prefers-color-scheme: dark)" srcset="project-3d-dark.svg" />
+    <img src="project-3d-light.svg" width="100%" alt="Resume Builder in 3D: collect details, store with Django and SQLite, generate a structured resume." />
   </picture>
 </a>
 
@@ -33,6 +33,11 @@ A full-stack application with dynamic forms, SQLite storage, and a responsive Bo
 <sub>Project concept illustration.</sub>
 
 ## My toolkit
+
+<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="stack-3d-dark.svg" />
+    <img src="stack-3d-light.svg" width="100%" alt="Isometric toolkit blocks: Python, C++, C, SQL, Django, HTML, CSS, Bootstrap, MySQL, SQLite, Git, Linux." />
+  </picture>
 
 <p>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="42" height="42" alt="Python" title="Python" /> &nbsp;
@@ -97,7 +102,13 @@ I completed **AI Industrial Training at InternVision in 2025**. My next learning
 
 ---
 
-### Let’s talk.  
+<a href="https://www.linkedin.com/in/shalinigupta35/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="connect-3d-dark.svg" />
+    <img src="connect-3d-light.svg" width="100%" alt="Let’s build something — open to internships and collaborations." />
+  </picture>
+</a>
+
 [guptashalini.554433@gmail.com](mailto:guptashalini.554433@gmail.com) · [Connect on LinkedIn](https://www.linkedin.com/in/shalinigupta35/)
 
 <sub>Icons by <a href="https://github.com/devicons/devicon">Devicon</a> · Statistics by <a href="https://github.com/anuraghazra/github-readme-stats">GitHub Readme Stats</a></sub>
