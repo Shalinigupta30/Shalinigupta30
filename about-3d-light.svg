@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="322" viewBox="0 0 1200 322" role="img">
+<title>About Shalini</title>
+<defs><linearGradient id="face" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EEE6F8"/><stop offset="1" stop-color="#FBF8FF"/></linearGradient><filter id="ds" x="-5%" y="-5%" width="110%" height="130%"><feDropShadow dx="0" dy="18" stdDeviation="14" flood-color="#5A3A96" flood-opacity=".35"/></filter></defs>
+<g filter="url(#ds)"><polygon points="1172,18 1188,34 1188,310 1172,294" fill="#7353B3"/><polygon points="22,294 1172,294 1188,310 38,310" fill="#9572D6"/><rect x="12" y="8" width="1160" height="286" rx="18" fill="url(#face)" stroke="#C8AEF7" stroke-opacity=".55" stroke-width="1.5"/></g>
+<rect x="13" y="9" width="1158" height="4" rx="2" fill="#C8AEF7" opacity=".9"/>
+<text x="48" y="54" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="#5E5474">ABOUT</text>
+<text x="48.8" y="103.6" opacity=".85" font-family="Georgia, 'Times New Roman', serif" font-size="38" letter-spacing="-.5" fill="#7353B3">Practical AI, built into the web.</text>
+<text x="48.1" y="102.7" opacity=".85" font-family="Georgia, 'Times New Roman', serif" font-size="38" letter-spacing="-.5" fill="#7353B3">Practical AI, built into the web.</text>
+<text x="47.4" y="101.8" opacity=".85" font-family="Georgia, 'Times New Roman', serif" font-size="38" letter-spacing="-.5" fill="#7353B3">Practical AI, built into the web.</text>
+<text x="46.7" y="100.9" opacity=".85" font-family="Georgia, 'Times New Roman', serif" font-size="38" letter-spacing="-.5" fill="#9572D6">Practical AI, built into the web.</text>
+<text x="46" y="100" font-family="Georgia, 'Times New Roman', serif" font-size="38" letter-spacing="-.5" fill="#211B30">Practical AI, built into the web.</text>
+<text x="48" y="142" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="18" fill="#211B30">Computer Science at the University of Delhi.</text>
+<text x="48" y="172" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="18" fill="#5E5474">I build web applications that put AI to practical use: reading aerial photos,</text>
+<text x="48" y="202" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="18" fill="#5E5474">recommending films, structuring resumes. Python and Django are where I started;</text>
+<text x="48" y="232" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="18" fill="#5E5474">Node.js and Three.js are where I've been spending my evenings.</text>
+<text x="48" y="262" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="18" fill="#5E5474">Internal SIH ’25 finalist  ·  AICTE MSME Campus Ambassador  ·  AI Industrial Training, InternVision ’25</text>
+</svg>

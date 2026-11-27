@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="322" viewBox="0 0 1200 322" role="img">
+<title>Beyond code and education</title>
+<defs><linearGradient id="face" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#231C36"/><stop offset="1" stop-color="#120F1C"/></linearGradient><filter id="ds" x="-5%" y="-5%" width="110%" height="130%"><feDropShadow dx="0" dy="18" stdDeviation="14" flood-color="#000000" flood-opacity=".35"/></filter></defs>
+<g filter="url(#ds)"><polygon points="1172,18 1188,34 1188,310 1172,294" fill="#8E4A6A"/><polygon points="22,294 1172,294 1188,310 38,310" fill="#C06A90"/><rect x="12" y="8" width="1160" height="286" rx="18" fill="url(#face)" stroke="#F2A7C3" stroke-opacity=".55" stroke-width="1.5"/></g>
+<rect x="13" y="9" width="1158" height="4" rx="2" fill="#F2A7C3" opacity=".9"/>
+<text x="48" y="54" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="#BEB4CF">BEYOND CODE · EDUCATION</text>
+<text x="48.8" y="103.6" opacity=".85" font-family="Georgia, 'Times New Roman', serif" font-size="38" letter-spacing="-.5" fill="#8E4A6A">Off the keyboard.</text>
+<text x="48.1" y="102.7" opacity=".85" font-family="Georgia, 'Times New Roman', serif" font-size="38" letter-spacing="-.5" fill="#8E4A6A">Off the keyboard.</text>
+<text x="47.4" y="101.8" opacity=".85" font-family="Georgia, 'Times New Roman', serif" font-size="38" letter-spacing="-.5" fill="#8E4A6A">Off the keyboard.</text>
+<text x="46.7" y="100.9" opacity=".85" font-family="Georgia, 'Times New Roman', serif" font-size="38" letter-spacing="-.5" fill="#C06A90">Off the keyboard.</text>
+<text x="46" y="100" font-family="Georgia, 'Times New Roman', serif" font-size="38" letter-spacing="-.5" fill="#F6F0E6">Off the keyboard.</text>
+<text x="48" y="142" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="18" fill="#F6F0E6">Finalist, Internal Smart India Hackathon 2025 — ENIAC Society, Dept. of Computer Science</text>
+<text x="48" y="172" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="18" fill="#BEB4CF">Campus Ambassador, AICTE MSME  ·  Volunteer, 12-Week Computer Literacy Programme</text>
+<text x="48" y="202" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="18" fill="#BEB4CF">Code Quest volunteer  ·  Graphic Team, Tech Melange 2024  ·  1st place, Inter-Departmental Volleyball 2025</text>
+<text x="48" y="232" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="18" fill="#BEB4CF">B.Sc. Computer Science, University of Delhi, 2023–2026</text>
+<text x="48" y="262" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="18" fill="#BEB4CF">InternVision AI Training  ·  GUVI × HCL DSA &amp; System Design  ·  SQL for Analysts  ·  Splunk Ignite  ·  Network Ninja</text>
+</svg>

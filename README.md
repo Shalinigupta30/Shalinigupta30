@@ -12,9 +12,10 @@
   <a href="https://github.com/Shalinigupta30?tab=repositories"><b>Repositories</b></a>
 </p>
 
-I study Computer Science at the **University of Delhi** and build web applications that put AI to practical use: reading aerial photos, recommending films, structuring resumes. Python and Django are where I started; Node.js and Three.js are where I've been spending my evenings.
-
-<sub><b>Internal SIH ’25 finalist</b> &nbsp;·&nbsp; <b>AICTE MSME Campus Ambassador</b> &nbsp;·&nbsp; <b>AI Industrial Training, InternVision ’25</b></sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="about-3d-dark.svg" />
+  <img src="about-3d-light.svg" width="100%" alt="About: Computer Science at the University of Delhi. I build web applications that put AI to practical use. Internal SIH ’25 finalist, AICTE MSME Campus Ambassador, AI Industrial Training at InternVision ’25." />
+</picture>
 
 <br />
 
@@ -27,7 +28,12 @@ I study Computer Science at the **University of Delhi** and build web applicatio
 </picture>
 </a>
 
-**[EchoLens](https://github.com/Shalinigupta30/aipowered-aerial-investigator)** — a private workspace for aerial imagery. Four analysis modes (general, infrastructure, agriculture, environmental), saved reports, annotated PNG and JSON export, Redis-backed rate limits and a Docker Compose deployment.
+<a href="https://github.com/Shalinigupta30/aipowered-aerial-investigator">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="echolens-text-3d-dark.svg" />
+  <img src="echolens-text-3d-light.svg" width="100%" alt="EchoLens details. Opens the repository." />
+</picture>
+</a>
 
 <br />
 
@@ -38,7 +44,12 @@ I study Computer Science at the **University of Delhi** and build web applicatio
 </picture>
 </a>
 
-**[EchoMyShow](https://github.com/Shalinigupta30/bookmyshow-clone)** — an independent cinema and live-events platform inspired by BookMyShow. 19 pages, a Three.js theatre preview alongside an accessible seat map, account-backed bookings, and Echo AI for spoiler-free, budget-aware suggestions. Listings and payments are sample data.
+<a href="https://github.com/Shalinigupta30/bookmyshow-clone">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="echomyshow-text-3d-dark.svg" />
+  <img src="echomyshow-text-3d-light.svg" width="100%" alt="EchoMyShow details. Opens the repository." />
+</picture>
+</a>
 
 <br />
 
@@ -49,7 +60,12 @@ I study Computer Science at the **University of Delhi** and build web applicatio
 </picture>
 </a>
 
-**[Resume Builder](https://github.com/Shalinigupta30/resume-builder-web-app)** — my first full-stack Django project: dynamic forms, SQLite storage and a responsive Bootstrap interface that turns personal details, education, skills and experience into a structured resume.
+<a href="https://github.com/Shalinigupta30/resume-builder-web-app">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="resume-text-3d-dark.svg" />
+  <img src="resume-text-3d-light.svg" width="100%" alt="Resume Builder details. Opens the repository." />
+</picture>
+</a>
 
 <br />
 
@@ -60,7 +76,7 @@ I study Computer Science at the **University of Delhi** and build web applicatio
   <img src="stack-3d-light.svg" width="100%" alt="Isometric toolkit blocks: Python, C++, C, SQL, Django, HTML, CSS, Bootstrap, MySQL, SQLite, Git, Linux." />
 </picture>
 
-<sub><b>Also:</b> Node.js · Express · Three.js · Gemini API · Redis · Docker &nbsp;|&nbsp; <b>Foundations:</b> data structures & algorithms, OOP, DBMS, operating systems</sub>
+<p align="center"><sub>Also: Node.js · Express · Three.js · Gemini API · Redis · Docker</sub></p>
 
 ## On GitHub
 
@@ -71,35 +87,17 @@ I study Computer Science at the **University of Delhi** and build web applicatio
   </picture>
 </a>
 
-## Next
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="next-3d-dark.svg" />
+  <img src="next-3d-light.svg" width="100%" alt="Next: data preparation, model evaluation and NLP with NumPy, pandas and scikit-learn; resume-to-job matching." />
+</picture>
 
-Data preparation, model evaluation and NLP with NumPy, pandas and scikit-learn. On my list: resume-to-job matching that shows which requirements a resume actually supports, built on top of Resume Builder.
-
-<details>
-<summary><b>Beyond code</b></summary>
 <br />
 
-- **Finalist**, Internal Smart India Hackathon 2025 — ENIAC Society, Department of Computer Science
-- **Campus Ambassador**, AICTE MSME Initiative
-- **Student volunteer**, 12-Week Computer Literacy Programme
-- **Volunteer**, Code Quest; Graphic Team, Tech Melange 2024
-- **1st place**, Inter-Departmental Volleyball Tournament 2025
-
-</details>
-
-<details>
-<summary><b>Education & training</b></summary>
-<br />
-
-**B.Sc. Computer Science** — University of Delhi, 2023–2026
-
-- Artificial Intelligence Industrial Training — InternVision, 2025
-- From Zero to SDE Pro: DSA & System Design — GUVI × HCL
-- SQL for Analyst Certification
-- Splunk Ignite Program
-- Network Ninja Bootcamp
-
-</details>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="beyond-3d-dark.svg" />
+  <img src="beyond-3d-light.svg" width="100%" alt="Beyond code: SIH 2025 finalist, AICTE MSME Campus Ambassador, volunteering, volleyball. Education: B.Sc. Computer Science, University of Delhi, 2023–2026, plus certifications." />
+</picture>
 
 <br />
 

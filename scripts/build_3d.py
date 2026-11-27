@@ -242,4 +242,70 @@ for name, fn in [("echolens-3d", echolens), ("echomyshow-3d", echomyshow), ("her
     for mode, t in THEMES.items():
         with open(os.path.join(ROOT, f"{name}-{mode}.svg"), "w") as f:
             f.write(fn(t))
+
+def esc(x): return x.replace("&","&amp;").replace("<","&lt;")
+
+def plate(t, title, kicker, heading, lines, foot=None, accent=0):
+    """A raised slab with extruded edges; heading in extruded 3D lettering."""
+    W = 1200; lh = 30
+    H = 172 + len(lines) * lh + (44 if foot else 0)
+    D = 16  # extrusion depth
+    acc = t['cubes'][accent]
+    o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img">',
+         f'<title>{esc(title)}</title>',
+         f'<defs><linearGradient id="face" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{t["bg2"]}"/><stop offset="1" stop-color="{t["bg1"]}"/></linearGradient>'
+         f'<filter id="ds" x="-5%" y="-5%" width="110%" height="130%"><feDropShadow dx="0" dy="18" stdDeviation="14" flood-color="{t["shadow"]}" flood-opacity=".35"/></filter></defs>']
+    x0, y0, w, h = 12, 8, W - 12 - D - 12, H - 8 - D - 12
+    # extruded sides (right + bottom)
+    o.append(f'<g filter="url(#ds)"><polygon points="{x0+w},{y0+10} {x0+w+D},{y0+D+10} {x0+w+D},{y0+h+D} {x0+w},{y0+h}" fill="{acc[2]}"/>'
+             f'<polygon points="{x0+10},{y0+h} {x0+w},{y0+h} {x0+w+D},{y0+h+D} {x0+D+10},{y0+h+D}" fill="{acc[1]}"/>'
+             f'<rect x="{x0}" y="{y0}" width="{w}" height="{h}" rx="18" fill="url(#face)" stroke="{acc[0]}" stroke-opacity=".55" stroke-width="1.5"/></g>')
+    o.append(f'<rect x="{x0+1}" y="{y0+1}" width="{w-2}" height="4" rx="2" fill="{acc[0]}" opacity=".9"/>')
+    o.append(f'<text x="48" y="54" {FONT} font-size="12" font-weight="700" letter-spacing="3" fill="{t["sub"]}">{esc(kicker)}</text>')
+    # extruded heading: stacked offset copies
+    for i in range(4, 0, -1):
+        o.append(f'<text x="{46+i*0.7:.1f}" y="{100+i*0.9:.1f}" opacity=".85" {SERIF} font-size="38" letter-spacing="-.5" fill="{acc[2] if i>1 else acc[1]}">{esc(heading)}</text>')
+    o.append(f'<text x="46" y="100" {SERIF} font-size="38" letter-spacing="-.5" fill="{t["ink"]}">{esc(heading)}</text>')
+    for i, l in enumerate(lines):
+        o.append(f'<text x="48" y="{142+i*lh}" {FONT} font-size="18" fill="{t["ink"] if i==0 else t["sub"]}">{esc(l)}</text>')
+    if foot:
+        fy = 142 + len(lines) * lh + 14
+        o.append(f'<g><rect x="48" y="{fy-18}" width="{len(foot)*8.4+28:.0f}" height="30" rx="8" fill="{acc[1]}"/>'
+                 f'<rect x="48" y="{fy-22}" width="{len(foot)*8.4+28:.0f}" height="30" rx="8" fill="{acc[0]}"/>'
+                 f'<text x="62" y="{fy-2}" {FONT} font-size="14" font-weight="700" fill="#211B30">{esc(foot)} →</text></g>')
+    o.append('</svg>'); return "\n".join(o)
+
+PLATES = {
+ "about-3d": dict(accent=0, title="About Shalini", kicker="ABOUT", heading="Practical AI, built into the web.",
+   lines=["Computer Science at the University of Delhi.",
+          "I build web applications that put AI to practical use: reading aerial photos,",
+          "recommending films, structuring resumes. Python and Django are where I started;",
+          "Node.js and Three.js are where I've been spending my evenings.",
+          "Internal SIH ’25 finalist  ·  AICTE MSME Campus Ambassador  ·  AI Industrial Training, InternVision ’25"]),
+ "echolens-text-3d": dict(accent=2, title="About EchoLens", kicker="ECHOLENS · DETAILS", heading="A private workspace for aerial imagery.",
+   lines=["Four analysis modes: general, infrastructure, agriculture and environmental.",
+          "Saved reports, annotated PNG and JSON export, Redis-backed rate limits",
+          "and a Docker Compose deployment."], foot="View repository"),
+ "echomyshow-text-3d": dict(accent=1, title="About EchoMyShow", kicker="ECHOMYSHOW · DETAILS", heading="An evening, from idea to ticket.",
+   lines=["An independent cinema and live-events platform inspired by BookMyShow: 19 pages,",
+          "a Three.js theatre preview beside an accessible seat map, account-backed bookings,",
+          "and Echo AI for spoiler-free, budget-aware suggestions. Listings and payments are sample data."], foot="View repository"),
+ "resume-text-3d": dict(accent=0, title="About Resume Builder", kicker="RESUME BUILDER · DETAILS", heading="Where full-stack started.",
+   lines=["My first full-stack Django project: dynamic forms, SQLite storage and a responsive",
+          "Bootstrap interface that turns personal details, education, skills and experience",
+          "into a structured resume."], foot="View repository"),
+ "next-3d": dict(accent=3, title="What's next", kicker="NEXT", heading="Learning in public.",
+   lines=["Data preparation, model evaluation and NLP with NumPy, pandas and scikit-learn.",
+          "On my list: resume-to-job matching that shows which requirements a resume",
+          "actually supports, built on top of Resume Builder."]),
+ "beyond-3d": dict(accent=1, title="Beyond code and education", kicker="BEYOND CODE · EDUCATION", heading="Off the keyboard.",
+   lines=["Finalist, Internal Smart India Hackathon 2025 — ENIAC Society, Dept. of Computer Science",
+          "Campus Ambassador, AICTE MSME  ·  Volunteer, 12-Week Computer Literacy Programme",
+          "Code Quest volunteer  ·  Graphic Team, Tech Melange 2024  ·  1st place, Inter-Departmental Volleyball 2025",
+          "B.Sc. Computer Science, University of Delhi, 2023–2026",
+          "InternVision AI Training  ·  GUVI × HCL DSA & System Design  ·  SQL for Analysts  ·  Splunk Ignite  ·  Network Ninja"]),
+}
+for _n, _cfg in PLATES.items():
+    for _m, _t in THEMES.items():
+        with open(os.path.join(ROOT, f"{_n}-{_m}.svg"), "w") as _f: _f.write(plate(_t, **_cfg))
 print("ok")
