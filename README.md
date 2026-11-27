@@ -19,7 +19,6 @@
 
 <br />
 
-## Selected work
 
 <a href="https://github.com/Shalinigupta30/aipowered-aerial-investigator">
 <picture>
@@ -69,7 +68,6 @@
 
 <br />
 
-## Toolkit
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="stack-3d-dark.svg" />
@@ -78,7 +76,6 @@
 
 <p align="center"><sub>Also: Node.js · Express · Three.js · Gemini API · Redis · Docker</sub></p>
 
-## On GitHub
 
 <a href="https://github.com/Shalinigupta30">
   <picture>
