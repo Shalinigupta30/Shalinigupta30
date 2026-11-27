@@ -173,7 +173,72 @@ def connect(t):
     o.append('</svg>')
     return "\n".join(o)
 
-for name, fn in [("hero-3d", hero), ("project-3d", project), ("stack-3d", stack), ("connect-3d", connect)]:
+
+def card(t, W, H, title, kicker, name, lines, chips):
+    o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img">',
+         f'<title>{title}</title>', defs(t, W, H)]
+    o.append(f'<text x="56" y="70" {FONT} font-size="13" font-weight="700" letter-spacing="3" fill="{t["sub"]}">{kicker}</text>')
+    o.append(f'<text x="54" y="128" {SERIF} font-size="54" letter-spacing="-1.5" fill="{t["ink"]}">{name}</text>')
+    for i, l in enumerate(lines):
+        o.append(f'<text x="56" y="{172+i*28}" {FONT} font-size="18" fill="{t["ink"] if i==0 else t["sub"]}">{l}</text>')
+    x = 56
+    for c in chips:
+        w = 16 + len(c) * 8.2
+        o.append(f'<g><rect x="{x}" y="{H-86}" width="{w:.0f}" height="30" rx="8" fill="{t["line"]}" opacity=".9"/>'
+                 f'<rect x="{x}" y="{H-90}" width="{w:.0f}" height="30" rx="8" fill="{t["bg2"]}" stroke="{t["line"]}"/>'
+                 f'<text x="{x+w/2:.0f}" y="{H-70}" {FONT} font-size="13" font-weight="600" fill="{t["ink"]}" text-anchor="middle">{c}</text></g>')
+        x += w + 10
+    return o
+
+def echolens(t):
+    W, H = 1200, 440
+    o = card(t, W, H, "EchoLens: drone and satellite photos turned into labelled object boxes, insights and exportable reports.",
+             "PROJECT · AI VISION", "EchoLens",
+             ["Aerial imagery in, labelled evidence out.", "Upload a drone or satellite photo, get object boxes,",
+              "category counts and a report you can export."], ["Node.js", "Express", "Gemini Vision", "SQLite", "Redis", "Docker"])
+    green = ("#BFE3A0", "#7FA862", "#5C8046") if t is THEMES['dark'] else ("#D2EDB8", "#93BA74", "#6F9655")
+    p = iso(880, 150, 40)
+    o.append(f'<ellipse cx="880" cy="300" rx="280" ry="150" fill="url(#glow)" class="pulse"/>')
+    o.append(prism(p, 0, 0, 6, 6, 0.5, (t['line'], t['bg2'], t['bg1'])))
+    # terrain tiles
+    tiles = [(0.3,0.3,1.6,2.4,0.25,green),(2.1,0.3,1.8,1.1,0.6,t['cubes'][2]),(4.1,0.3,1.6,1.6,0.4,green),
+             (2.1,1.6,1.1,1.1,0.9,t['cubes'][0]),(3.4,1.6,0.6,0.6,1.3,t['cubes'][3]),(0.3,3.0,2.6,2.7,0.15,t['cubes'][2]),
+             (3.2,3.2,2.5,1.0,0.3,green),(3.2,4.5,1.1,1.2,0.7,t['cubes'][1]),(4.6,4.5,1.1,1.2,0.5,t['cubes'][0])]
+    for (x,y,w,d,h,c) in tiles: o.append(prism(p, x, y, w, d, h, c, z=0.5))
+    # detection boxes (top face outlines) floating above targets
+    for i,(x,y,w,d,z) in enumerate([(2.0,1.5,1.3,1.3,1.6),(4.0,0.2,1.8,1.8,1.1),(3.1,4.4,1.3,1.4,1.4)]):
+        q=[p(x,y,z),p(x+w,y,z),p(x+w,y+d,z),p(x,y+d,z)]
+        o.append(f'<g class="f{i+1}"><polygon points="{pts(q)}" fill="#7CFC9A" fill-opacity=".12" stroke="#5BE37D" stroke-width="2.2"/>'
+                 f'<text x="{q[0][0]:.0f}" y="{q[0][1]-8:.0f}" {FONT} font-size="11" font-weight="700" fill="#5BE37D" text-anchor="middle">#{i+1:02d}</text></g>')
+    # scanning drone plate
+    o.append('<g class="f2">' + prism(p, 1.6, 1.6, 1.4, 1.4, 0.18, (t['ink'], t['sub'], t['line']), z=3.6) + '</g>')
+    a,b = p(2.3,2.3,3.6)
+    o.append(f'<line x1="{a:.0f}" y1="{b:.0f}" x2="{a:.0f}" y2="{b+120:.0f}" stroke="#5BE37D" stroke-width="2" class="dash" opacity=".8"/>')
+    o.append('</svg>'); return "\n".join(o)
+
+def echomyshow(t):
+    W, H = 1200, 440
+    o = card(t, W, H, "EchoMyShow: a 3D cinema and live-events booking platform with AI recommendations and sandbox checkout.",
+             "PROJECT · FULL STACK + 3D", "EchoMyShow",
+             ["Make a night of it.", "Discover films in 3D, ask Echo AI what to watch,",
+              "pick seats in a Three.js theatre, check out in a sandbox."], ["Node.js", "Three.js", "SQLite", "Gemini", "19 pages"])
+    verm = ("#F08A66", "#C65433", "#94391F")
+    seat = (t['ink'], t['sub'], t['line']) if t is THEMES['dark'] else ("#FFFFFF", "#CFC4DE", "#B0A3C4")
+    p = iso(860, 120, 36)
+    o.append(f'<ellipse cx="900" cy="290" rx="290" ry="150" fill="url(#glow)" class="pulse"/>')
+    o.append(prism(p, 0, 0, 8, 7, 0.4, (t['line'], t['bg2'], t['bg1'])))
+    # screen at back (y=0 side)
+    o.append(f'<g class="pulse">' + prism(p, 0.8, 0.3, 6.4, 0.3, 2.6, verm, z=0.4) + '</g>')
+    # tiered rows
+    for r in range(4):
+        y = 2.0 + r * 1.2; z = 0.4 + r * 0.35
+        o.append(prism(p, 0.6, y, 6.8, 1.2, 0.35 + 0.0, (t['line'], t['bg2'], t['bg1']), z=0.4 + r*0.35 - 0.0) if r else '')
+        for c in range(7):
+            col = verm if (r == 1 and c in (3, 4)) else seat
+            o.append(prism(p, 0.9 + c * 0.92, y + 0.3, 0.6, 0.6, 0.45, col, z=z + (0.35 if r else 0)))
+    o.append('</svg>'); return "\n".join(o)
+
+for name, fn in [("echolens-3d", echolens), ("echomyshow-3d", echomyshow), ("hero-3d", hero), ("project-3d", project), ("stack-3d", stack), ("connect-3d", connect)]:
     for mode, t in THEMES.items():
         with open(os.path.join(ROOT, f"{name}-{mode}.svg"), "w") as f:
             f.write(fn(t))

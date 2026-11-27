@@ -1,96 +1,97 @@
+<a href="https://shalinigupta-portfolio.vercel.app/">
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="hero-3d-dark.svg" />
-    <img src="hero-3d-light.svg" width="100%" alt="Shalini Gupta — Python developer and Computer Science student at the University of Delhi, shown beside an isometric 3D stack of Python, Django, SQL and AI blocks." />
-  </picture>
-
-<p align="center"><img src="intro.svg" width="780" alt="Python / Django / SQL · Exploring AI and machine learning · Internal SIH 2025 finalist" /></p>
+  <source media="(prefers-color-scheme: dark)" srcset="hero-3d-dark.svg" />
+  <img src="hero-3d-light.svg" width="100%" alt="Shalini Gupta — Python developer and Computer Science student at the University of Delhi, beside isometric Python, Django, SQL and AI blocks." />
+</picture>
+</a>
 
 <p align="center">
-  <a href="mailto:guptashalini.554433@gmail.com"><b>Email ↗</b></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/shalinigupta35/"><b>LinkedIn ↗</b></a> &nbsp; · &nbsp;
-  <a href="https://github.com/Shalinigupta30?tab=repositories"><b>Repositories ↗</b></a>
+  <a href="https://shalinigupta-portfolio.vercel.app/"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/shalinigupta35/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="mailto:guptashalini.554433@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Shalinigupta30?tab=repositories"><b>Repositories</b></a>
 </p>
 
-I'm **Shalini Gupta**, a Computer Science undergraduate at the **University of Delhi**. I build with Python, Django, and SQL, and I'm exploring how machine learning can fit into useful web applications.
+I study Computer Science at the **University of Delhi** and build web applications that put AI to practical use: reading aerial photos, recommending films, structuring resumes. Python and Django are where I started; Node.js and Three.js are where I've been spending my evenings.
 
-**Internal SIH ’25 finalist** &nbsp; · &nbsp; **AICTE MSME Campus Ambassador**
+<sub><b>Internal SIH ’25 finalist</b> &nbsp;·&nbsp; <b>AICTE MSME Campus Ambassador</b> &nbsp;·&nbsp; <b>AI Industrial Training, InternVision ’25</b></sub>
 
 <br />
 
-## A project I built
+## Selected work
+
+<a href="https://github.com/Shalinigupta30/aipowered-aerial-investigator">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="echolens-3d-dark.svg" />
+  <img src="echolens-3d-light.svg" width="100%" alt="EchoLens — turn drone and satellite photos into labelled object boxes, insights and exportable reports. Node.js, Express, Gemini Vision, SQLite, Redis, Docker." />
+</picture>
+</a>
+
+**[EchoLens](https://github.com/Shalinigupta30/aipowered-aerial-investigator)** — a private workspace for aerial imagery. Four analysis modes (general, infrastructure, agriculture, environmental), saved reports, annotated PNG and JSON export, Redis-backed rate limits and a Docker Compose deployment.
+
+<br />
+
+<a href="https://github.com/Shalinigupta30/bookmyshow-clone">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="echomyshow-3d-dark.svg" />
+  <img src="echomyshow-3d-light.svg" width="100%" alt="EchoMyShow — a cinema and live-events platform with 3D discovery, Gemini-powered recommendations, a Three.js seat preview and sandbox checkout." />
+</picture>
+</a>
+
+**[EchoMyShow](https://github.com/Shalinigupta30/bookmyshow-clone)** — an independent cinema and live-events platform inspired by BookMyShow. 19 pages, a Three.js theatre preview alongside an accessible seat map, account-backed bookings, and Echo AI for spoiler-free, budget-aware suggestions. Listings and payments are sample data.
+
+<br />
 
 <a href="https://github.com/Shalinigupta30/resume-builder-web-app">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="project-3d-dark.svg" />
-    <img src="project-3d-light.svg" width="100%" alt="Resume Builder in 3D: collect details, store with Django and SQLite, generate a structured resume." />
-  </picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="project-3d-dark.svg" />
+  <img src="project-3d-light.svg" width="100%" alt="Resume Builder — collect details with dynamic forms, store them with Django and SQLite, generate a structured resume." />
+</picture>
 </a>
 
-**[Browse the code ↗](https://github.com/Shalinigupta30/resume-builder-web-app)** · [Commit history](https://github.com/Shalinigupta30/resume-builder-web-app/commits)
+**[Resume Builder](https://github.com/Shalinigupta30/resume-builder-web-app)** — my first full-stack Django project: dynamic forms, SQLite storage and a responsive Bootstrap interface that turns personal details, education, skills and experience into a structured resume.
 
-A full-stack application with dynamic forms, SQLite storage, and a responsive Bootstrap interface. It organizes personal details, education, skills, and experience into a structured resume.
+<br />
 
-<sub>Project concept illustration.</sub>
-
-## My toolkit
+## Toolkit
 
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="stack-3d-dark.svg" />
-    <img src="stack-3d-light.svg" width="100%" alt="Isometric toolkit blocks: Python, C++, C, SQL, Django, HTML, CSS, Bootstrap, MySQL, SQLite, Git, Linux." />
-  </picture>
+  <source media="(prefers-color-scheme: dark)" srcset="stack-3d-dark.svg" />
+  <img src="stack-3d-light.svg" width="100%" alt="Isometric toolkit blocks: Python, C++, C, SQL, Django, HTML, CSS, Bootstrap, MySQL, SQLite, Git, Linux." />
+</picture>
 
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="42" height="42" alt="Python" title="Python" /> &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="42" height="42" alt="C++" title="C++" /> &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-plain.svg" width="42" height="42" alt="Django" title="Django" /> &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="42" height="42" alt="HTML" title="HTML" /> &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="42" height="42" alt="CSS" title="CSS" /> &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="42" height="42" alt="Bootstrap" title="Bootstrap" /> &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="42" height="42" alt="MySQL" title="MySQL" /> &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" width="42" height="42" alt="SQLite" title="SQLite" /> &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="42" height="42" alt="Git" title="Git" /> &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="42" height="42" alt="Linux" title="Linux" /> &nbsp;
-</p>
+<sub><b>Also:</b> Node.js · Express · Three.js · Gemini API · Redis · Docker &nbsp;|&nbsp; <b>Foundations:</b> data structures & algorithms, OOP, DBMS, operating systems</sub>
 
-**Programming:** Python, C++, C, SQL  
-**Web & databases:** Django, HTML, CSS, Bootstrap, MySQL, SQLite  
-**Tools:** Git, VS Code, Linux, Windows  
-**Foundations:** Data structures & algorithms, OOP, DBMS, operating systems
+## On GitHub
 
-## A little GitHub activity
-
-<a href="https://github.com/Shalinigupta30?tab=overview">
+<a href="https://github.com/Shalinigupta30">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Shalinigupta30&amp;show_icons=true&amp;hide_rank=true&amp;title_color=C4A9E8&amp;text_color=C9D1D9&amp;icon_color=C4A9E8&amp;bg_color=201C2A&amp;hide_border=true&amp;custom_title=Shalini%27s%20GitHub&amp;card_width=480&amp;disable_animations=true" />
-    <img src="https://github-readme-stats.vercel.app/api?username=Shalinigupta30&amp;show_icons=true&amp;hide_rank=true&amp;title_color=74518F&amp;text_color=29243B&amp;icon_color=74518F&amp;bg_color=F0EAF5&amp;hide_border=true&amp;custom_title=Shalini%27s%20GitHub&amp;card_width=480&amp;disable_animations=true" width="520" alt="Shalini's live GitHub statistics. Open the GitHub profile if the card is unavailable." />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Shalinigupta30&amp;show_icons=true&amp;hide_rank=true&amp;title_color=B794F4&amp;text_color=BEB4CF&amp;icon_color=B794F4&amp;bg_color=1A1528&amp;hide_border=true&amp;custom_title=Activity&amp;card_width=480&amp;disable_animations=true" />
+    <img src="https://github-readme-stats.vercel.app/api?username=Shalinigupta30&amp;show_icons=true&amp;hide_rank=true&amp;title_color=7353B3&amp;text_color=5E5474&amp;icon_color=7353B3&amp;bg_color=F5F0FB&amp;hide_border=true&amp;custom_title=Activity&amp;card_width=480&amp;disable_animations=true" width="480" alt="Shalini's GitHub statistics." />
   </picture>
 </a>
 
-[All repositories](https://github.com/Shalinigupta30?tab=repositories) · [Contribution history](https://github.com/Shalinigupta30?tab=overview) · [This profile's source](https://github.com/Shalinigupta30/Shalinigupta30)
+## Next
 
-<sub>Live GitHub data; updates may be cached.</sub>
-
-## What I want to explore next
-
-I completed **AI Industrial Training at InternVision in 2025**. My next learning goals are data preparation, model evaluation, and NLP using NumPy, pandas, and scikit-learn.
-
-**An idea on my list:** resume-to-job matching that explains which requirements a resume supports. This is a proposed extension to my Django project.
+Data preparation, model evaluation and NLP with NumPy, pandas and scikit-learn. On my list: resume-to-job matching that shows which requirements a resume actually supports, built on top of Resume Builder.
 
 <details>
-<summary><b>Beyond code — competitions, leadership & volunteering</b></summary>
+<summary><b>Beyond code</b></summary>
+<br />
 
-- **Finalist:** Internal Smart India Hackathon 2025, ENIAC Society, Department of Computer Science.
-- **Campus Ambassador:** AICTE MSME Initiative.
-- **Student volunteer:** 12-Week Computer Literacy Programme, Department of Computer Science.
-- **Events & design:** Code Quest volunteer; Graphic Team volunteer, Tech Melange 2024.
-- **Volleyball:** 1st place, Inter-Departmental Tournament 2025, representing Computer Science.
+- **Finalist**, Internal Smart India Hackathon 2025 — ENIAC Society, Department of Computer Science
+- **Campus Ambassador**, AICTE MSME Initiative
+- **Student volunteer**, 12-Week Computer Literacy Programme
+- **Volunteer**, Code Quest; Graphic Team, Tech Melange 2024
+- **1st place**, Inter-Departmental Volleyball Tournament 2025
 
 </details>
 
 <details>
 <summary><b>Education & training</b></summary>
+<br />
 
-**B.Sc. Computer Science — University of Delhi, 2023–2026**
+**B.Sc. Computer Science** — University of Delhi, 2023–2026
 
 - Artificial Intelligence Industrial Training — InternVision, 2025
 - From Zero to SDE Pro: DSA & System Design — GUVI × HCL
@@ -100,15 +101,13 @@ I completed **AI Industrial Training at InternVision in 2025**. My next learning
 
 </details>
 
----
+<br />
 
-<a href="https://www.linkedin.com/in/shalinigupta35/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="connect-3d-dark.svg" />
-    <img src="connect-3d-light.svg" width="100%" alt="Let’s build something — open to internships and collaborations." />
-  </picture>
+<a href="https://shalinigupta-portfolio.vercel.app/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="connect-3d-dark.svg" />
+  <img src="connect-3d-light.svg" width="100%" alt="Let’s build something — open to internships and collaborations." />
+</picture>
 </a>
 
-[guptashalini.554433@gmail.com](mailto:guptashalini.554433@gmail.com) · [Connect on LinkedIn](https://www.linkedin.com/in/shalinigupta35/)
-
-<sub>Icons by <a href="https://github.com/devicons/devicon">Devicon</a> · Statistics by <a href="https://github.com/anuraghazra/github-readme-stats">GitHub Readme Stats</a></sub>
+<p align="center"><a href="mailto:guptashalini.554433@gmail.com">guptashalini.554433@gmail.com</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/shalinigupta35/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://shalinigupta-portfolio.vercel.app/">shalinigupta-portfolio.vercel.app</a></p>
